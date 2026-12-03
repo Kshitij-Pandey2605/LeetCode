@@ -16,10 +16,12 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Kshitij-Pandey2605/LeetCode/tree/master/0020-valid-parentheses) |
+| [1544-make-the-string-great](https://github.com/Kshitij-Pandey2605/LeetCode/tree/master/1544-make-the-string-great) |
 ## Stack
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Kshitij-Pandey2605/LeetCode/tree/master/0020-valid-parentheses) |
+| [1544-make-the-string-great](https://github.com/Kshitij-Pandey2605/LeetCode/tree/master/1544-make-the-string-great) |
 ## Bracket Sequences
 |  |
 | ------- |
