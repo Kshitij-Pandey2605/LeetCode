@@ -21,6 +21,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Kshitij-Pandey2605/LeetCode/tree/master/0020-valid-parentheses) |
+| [0234-palindrome-linked-list](https://github.com/Kshitij-Pandey2605/LeetCode/tree/master/0234-palindrome-linked-list) |
 | [1544-make-the-string-great](https://github.com/Kshitij-Pandey2605/LeetCode/tree/master/1544-make-the-string-great) |
 ## Bracket Sequences
 |  |
@@ -34,4 +35,16 @@
 |  |
 | ------- |
 | [0374-guess-number-higher-or-lower](https://github.com/Kshitij-Pandey2605/LeetCode/tree/master/0374-guess-number-higher-or-lower) |
+## Linked List
+|  |
+| ------- |
+| [0234-palindrome-linked-list](https://github.com/Kshitij-Pandey2605/LeetCode/tree/master/0234-palindrome-linked-list) |
+## Two Pointers
+|  |
+| ------- |
+| [0234-palindrome-linked-list](https://github.com/Kshitij-Pandey2605/LeetCode/tree/master/0234-palindrome-linked-list) |
+## Recursion
+|  |
+| ------- |
+| [0234-palindrome-linked-list](https://github.com/Kshitij-Pandey2605/LeetCode/tree/master/0234-palindrome-linked-list) |
 <!---LeetCode Topics End-->
