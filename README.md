@@ -22,6 +22,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/Kshitij-Pandey2605/LeetCode/tree/master/0020-valid-parentheses) |
 | [0234-palindrome-linked-list](https://github.com/Kshitij-Pandey2605/LeetCode/tree/master/0234-palindrome-linked-list) |
+| [0682-baseball-game](https://github.com/Kshitij-Pandey2605/LeetCode/tree/master/0682-baseball-game) |
 | [1544-make-the-string-great](https://github.com/Kshitij-Pandey2605/LeetCode/tree/master/1544-make-the-string-great) |
 ## Bracket Sequences
 |  |
@@ -62,4 +63,12 @@
 | ------- |
 | [0700-search-in-a-binary-search-tree](https://github.com/Kshitij-Pandey2605/LeetCode/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Kshitij-Pandey2605/LeetCode/tree/master/0701-insert-into-a-binary-search-tree) |
+## Array
+|  |
+| ------- |
+| [0682-baseball-game](https://github.com/Kshitij-Pandey2605/LeetCode/tree/master/0682-baseball-game) |
+## Simulation
+|  |
+| ------- |
+| [0682-baseball-game](https://github.com/Kshitij-Pandey2605/LeetCode/tree/master/0682-baseball-game) |
 <!---LeetCode Topics End-->
