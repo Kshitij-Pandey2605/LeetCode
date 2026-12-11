@@ -67,8 +67,13 @@
 |  |
 | ------- |
 | [0682-baseball-game](https://github.com/Kshitij-Pandey2605/LeetCode/tree/master/0682-baseball-game) |
+| [1052-grumpy-bookstore-owner](https://github.com/Kshitij-Pandey2605/LeetCode/tree/master/1052-grumpy-bookstore-owner) |
 ## Simulation
 |  |
 | ------- |
 | [0682-baseball-game](https://github.com/Kshitij-Pandey2605/LeetCode/tree/master/0682-baseball-game) |
+## Sliding Window
+|  |
+| ------- |
+| [1052-grumpy-bookstore-owner](https://github.com/Kshitij-Pandey2605/LeetCode/tree/master/1052-grumpy-bookstore-owner) |
 <!---LeetCode Topics End-->
