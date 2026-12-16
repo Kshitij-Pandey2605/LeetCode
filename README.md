@@ -68,6 +68,7 @@
 | ------- |
 | [0682-baseball-game](https://github.com/Kshitij-Pandey2605/LeetCode/tree/master/0682-baseball-game) |
 | [1052-grumpy-bookstore-owner](https://github.com/Kshitij-Pandey2605/LeetCode/tree/master/1052-grumpy-bookstore-owner) |
+| [3024-type-of-triangle](https://github.com/Kshitij-Pandey2605/LeetCode/tree/master/3024-type-of-triangle) |
 ## Simulation
 |  |
 | ------- |
@@ -76,4 +77,16 @@
 |  |
 | ------- |
 | [1052-grumpy-bookstore-owner](https://github.com/Kshitij-Pandey2605/LeetCode/tree/master/1052-grumpy-bookstore-owner) |
+## Math
+|  |
+| ------- |
+| [3024-type-of-triangle](https://github.com/Kshitij-Pandey2605/LeetCode/tree/master/3024-type-of-triangle) |
+## Sorting
+|  |
+| ------- |
+| [3024-type-of-triangle](https://github.com/Kshitij-Pandey2605/LeetCode/tree/master/3024-type-of-triangle) |
+## Polygons
+|  |
+| ------- |
+| [3024-type-of-triangle](https://github.com/Kshitij-Pandey2605/LeetCode/tree/master/3024-type-of-triangle) |
 <!---LeetCode Topics End-->
