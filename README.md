@@ -16,6 +16,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Kshitij-Pandey2605/LeetCode/tree/master/0020-valid-parentheses) |
+| [0383-ransom-note](https://github.com/Kshitij-Pandey2605/LeetCode/tree/master/0383-ransom-note) |
 | [1544-make-the-string-great](https://github.com/Kshitij-Pandey2605/LeetCode/tree/master/1544-make-the-string-great) |
 ## Stack
 |  |
@@ -89,4 +90,12 @@
 |  |
 | ------- |
 | [3024-type-of-triangle](https://github.com/Kshitij-Pandey2605/LeetCode/tree/master/3024-type-of-triangle) |
+## Hash Table
+|  |
+| ------- |
+| [0383-ransom-note](https://github.com/Kshitij-Pandey2605/LeetCode/tree/master/0383-ransom-note) |
+## Counting
+|  |
+| ------- |
+| [0383-ransom-note](https://github.com/Kshitij-Pandey2605/LeetCode/tree/master/0383-ransom-note) |
 <!---LeetCode Topics End-->
