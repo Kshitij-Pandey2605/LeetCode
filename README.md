@@ -69,11 +69,13 @@
 | ------- |
 | [0682-baseball-game](https://github.com/Kshitij-Pandey2605/LeetCode/tree/master/0682-baseball-game) |
 | [1052-grumpy-bookstore-owner](https://github.com/Kshitij-Pandey2605/LeetCode/tree/master/1052-grumpy-bookstore-owner) |
+| [2974-minimum-number-game](https://github.com/Kshitij-Pandey2605/LeetCode/tree/master/2974-minimum-number-game) |
 | [3024-type-of-triangle](https://github.com/Kshitij-Pandey2605/LeetCode/tree/master/3024-type-of-triangle) |
 ## Simulation
 |  |
 | ------- |
 | [0682-baseball-game](https://github.com/Kshitij-Pandey2605/LeetCode/tree/master/0682-baseball-game) |
+| [2974-minimum-number-game](https://github.com/Kshitij-Pandey2605/LeetCode/tree/master/2974-minimum-number-game) |
 ## Sliding Window
 |  |
 | ------- |
@@ -85,6 +87,7 @@
 ## Sorting
 |  |
 | ------- |
+| [2974-minimum-number-game](https://github.com/Kshitij-Pandey2605/LeetCode/tree/master/2974-minimum-number-game) |
 | [3024-type-of-triangle](https://github.com/Kshitij-Pandey2605/LeetCode/tree/master/3024-type-of-triangle) |
 ## Polygons
 |  |
@@ -98,4 +101,8 @@
 |  |
 | ------- |
 | [0383-ransom-note](https://github.com/Kshitij-Pandey2605/LeetCode/tree/master/0383-ransom-note) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [2974-minimum-number-game](https://github.com/Kshitij-Pandey2605/LeetCode/tree/master/2974-minimum-number-game) |
 <!---LeetCode Topics End-->
