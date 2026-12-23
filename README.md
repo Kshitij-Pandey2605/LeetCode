@@ -69,6 +69,7 @@
 | ------- |
 | [0682-baseball-game](https://github.com/Kshitij-Pandey2605/LeetCode/tree/master/0682-baseball-game) |
 | [1052-grumpy-bookstore-owner](https://github.com/Kshitij-Pandey2605/LeetCode/tree/master/1052-grumpy-bookstore-owner) |
+| [2798-number-of-employees-who-met-the-target](https://github.com/Kshitij-Pandey2605/LeetCode/tree/master/2798-number-of-employees-who-met-the-target) |
 | [2974-minimum-number-game](https://github.com/Kshitij-Pandey2605/LeetCode/tree/master/2974-minimum-number-game) |
 | [3024-type-of-triangle](https://github.com/Kshitij-Pandey2605/LeetCode/tree/master/3024-type-of-triangle) |
 ## Simulation
